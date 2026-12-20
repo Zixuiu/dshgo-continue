@@ -1,25 +1,49 @@
 {
-  "name": "dshgo-continue",
-  "version": "1.0.1",
-  "private": false,
+  "name": "dsh-go-continue",
+  "version": "0.3.0",
+  "private": true,
   "type": "module",
   "main": "lib/index.js",
-  "license": "MIT",
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
   },
   "engines": {
-    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
   },
   "dshGo": {
     "v": 1,
-    "title": { "zh": "一键继续", "en": "Continue" },
-    "icon": "play",
+    "title": {
+      "zh": "继续",
+      "en": "Continue"
+    },
+    "icon": "reply",
     "contributes": {
       "composer.actions": [
-        { "id": "continue", "label": { "zh": "一键继续", "en": "Continue" }, "icon": "play" }
+        {
+          "id": "continue-capsule",
+          "label": {
+            "zh": "继续",
+            "en": "Continue"
+          },
+          "icon": "reply"
+        }
+      ],
+      "panels": [
+        {
+          "id": "continue-pick",
+          "title": {
+            "zh": "继续对话",
+            "en": "Continue"
+          },
+          "icon": "reply",
+          "placement": [
+            "session.tab",
+            "chat.panel",
+            "plugin"
+          ]
+        }
       ]
     }
   }
