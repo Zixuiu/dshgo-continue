@@ -1,4 +1,4 @@
 # id: any unique id; name: must equal "name" in package.json.
 - insert:
-    - id: dsh-go-continue
-      name: dsh-go-continue
+    - id: dshgo-continue
+      name: dshgo-continue

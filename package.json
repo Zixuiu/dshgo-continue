@@ -1,9 +1,22 @@
 {
-  "name": "dsh-go-continue",
-  "version": "0.3.0",
-  "private": true,
+  "name": "dshgo-continue",
+  "version": "1.0.2",
+  "description": "DSH Go 原生插件：一键继续所有未归档对话",
   "type": "module",
   "main": "lib/index.js",
+  "license": "MIT",
+  "author": "Zixuiu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zixuiu/dshgo-continue.git"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-go",
+    "dsh-plugin",
+    "session",
+    "continue"
+  ],
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
